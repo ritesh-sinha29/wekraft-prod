@@ -554,7 +554,7 @@ export default async function DocPage({
         <div className="mt-10 rounded-xl border border-white/10 bg-zinc-900/40 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p className="text-sm font-semibold text-white">
-              Ready to try {doc.title} in WeKraft?
+              Ready to try {docInfo?.title || "this"} in WeKraft?
             </p>
             <p className="text-xs text-[#8a8b92] mt-1">
               Unify sprints, GitHub sync, Teamspace, and Kaya AI in one workspace.
