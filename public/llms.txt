@@ -52,3 +52,17 @@
 - **AI Agents**
   - [/web/docs/kaya-pm](https://wekraft.tech/web/docs/kaya-pm): Interacting with Kaya PM for PRD generation and sprint planning.
   - [/web/docs/harry-dev](https://wekraft.tech/web/docs/harry-dev): Utilizing Harry Dev for automation and reviews.
+
+## Product, Pricing & Comparisons
+- [/web](https://wekraft.tech/web): WeKraft platform overview and capabilities.
+- [/web/pricing](https://wekraft.tech/web/pricing): Free, Plus ($9/mo), and Pro ($20/mo) plans.
+- [/web/features/kaya-ai](https://wekraft.tech/web/features/kaya-ai): Kaya AI autonomous project manager for engineering teams.
+- [/web/features/ide-git-sync](https://wekraft.tech/web/features/ide-git-sync): VS Code & GitHub synchronization for sprints and time logs.
+- [/web/guides/ai-sprint-planning](https://wekraft.tech/web/guides/ai-sprint-planning): 4-step guide to AI-assisted sprint planning without context switching.
+- [/web/why-wekraft](https://wekraft.tech/web/why-wekraft): Why engineering teams switch to WeKraft.
+- [/web/faq](https://wekraft.tech/web/faq): Security, Application-Level Encryption (ALE), and Audit Logs FAQ.
+- [/web/wekraft-vs-linear](https://wekraft.tech/web/wekraft-vs-linear): WeKraft vs Linear comparison.
+- [/web/wekraft-vs-jira](https://wekraft.tech/web/wekraft-vs-jira): WeKraft vs Jira comparison.
+- [/web/wekraft-vs-asana](https://wekraft.tech/web/wekraft-vs-asana): WeKraft vs Asana comparison.
+- [/web/wekraft-vs-notion](https://wekraft.tech/web/wekraft-vs-notion): WeKraft vs Notion comparison.
+- [/web/wekraft-vs-plane](https://wekraft.tech/web/wekraft-vs-plane): WeKraft vs Plane comparison.

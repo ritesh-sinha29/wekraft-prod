@@ -9,9 +9,7 @@ import { CheckCircle2, ArrowRight } from "lucide-react";
 import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "WeKraft vs Asana",
-  },
+  title: "WeKraft vs Asana (2026): Built for Engineering Teams, Git & VS Code",
   description: "Asana is good for general task templates, but lacks developer workflows. Compare Asana with WeKraft's VS Code sync, unified docs, and AI PM agents.",
   alternates: {
     canonical: "https://wekraft.tech/web/wekraft-vs-asana",

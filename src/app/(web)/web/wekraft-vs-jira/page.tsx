@@ -9,9 +9,7 @@ import { Briefcase, ArrowRight } from "lucide-react";
 import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "WeKraft vs Jira",
-  },
+  title: "WeKraft vs Jira (2026): Fast AI Project Management Without the Bloat",
   description: "Ditch the slow loading screens and configuration bloat. Compare Jira with WeKraft's sub-second performance, native AI agents, and built-in meetings.",
   alternates: {
     canonical: "https://wekraft.tech/web/wekraft-vs-jira",

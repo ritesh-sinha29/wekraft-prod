@@ -9,9 +9,7 @@ import { FileText, ArrowRight } from "lucide-react";
 import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "WeKraft vs Notion",
-  },
+  title: "WeKraft vs Notion (2026): Sprints, Issue Tracking & AI PM Agents",
   description: "Notion is great for documents, but fails as a software engineering hub. Compare Notion with WeKraft's native developer cycles, VS Code sync, and AI agents.",
   alternates: {
     canonical: "https://wekraft.tech/web/wekraft-vs-notion",

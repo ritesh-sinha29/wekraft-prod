@@ -156,6 +156,9 @@ const Footer = () => {
               links={[
                 { label: "Overview", href: "/web" },
                 { label: "Pricing", href: "/web/pricing" },
+                { label: "Kaya AI PM", href: "/web/features/kaya-ai" },
+                { label: "VS Code & Git Sync", href: "/web/features/ide-git-sync" },
+                { label: "AI Sprint Guide", href: "/web/guides/ai-sprint-planning" },
                 { label: "Why WeKraft?", href: "/web/why-wekraft" },
                 { label: "About WeKraft", href: "/web/about" },
                 { label: "Dashboard", href: "/dashboard" },
@@ -226,6 +229,7 @@ const Footer = () => {
               title="Legal"
               links={[
                 { label: "Security & Trust", href: "/web/docs/security" },
+                { label: "Security FAQ", href: "/web/faq" },
                 { label: "Terms of Service", href: "/web/docs/terms" },
                 { label: "Privacy Policy", href: "/web/docs/privacy" },
               ]}

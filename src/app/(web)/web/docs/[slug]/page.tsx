@@ -550,6 +550,26 @@ export default async function DocPage({
         {/* Feedback widget */}
         <FeedbackWidget />
 
+        {/* Docs-to-Product CTA */}
+        <div className="mt-10 rounded-xl border border-white/10 bg-zinc-900/40 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-sm font-semibold text-white">
+              Ready to try {doc.title} in WeKraft?
+            </p>
+            <p className="text-xs text-[#8a8b92] mt-1">
+              Unify sprints, GitHub sync, Teamspace, and Kaya AI in one workspace.
+            </p>
+          </div>
+          <div className="flex items-center gap-3 shrink-0">
+            <Button asChild size="sm" className="bg-white text-black hover:bg-neutral-200">
+              <Link href="/sign-up">Start Free</Link>
+            </Button>
+            <Button asChild size="sm" variant="outline" className="border-white/15 text-white hover:bg-white/5">
+              <Link href="/web/pricing">Pricing</Link>
+            </Button>
+          </div>
+        </div>
+
         {/* Prev / Next Nav */}
         <div className="mt-12 pt-6 border-t border-white/8 flex items-center justify-between">
           {prevDoc ? (

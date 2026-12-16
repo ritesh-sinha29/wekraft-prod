@@ -8,9 +8,7 @@ import { Compass, ArrowRight } from "lucide-react";
 import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "WeKraft vs Linear",
-  },
+  title: "WeKraft vs Linear (2026): AI PM Agents, Video & Built-In Wikis",
   description: "Linear is fast, but it excludes collaboration. Compare Linear with WeKraft's native AI agents, integrated video rooms, and built-in team Wikis.",
   alternates: {
     canonical: "https://wekraft.tech/web/wekraft-vs-linear",

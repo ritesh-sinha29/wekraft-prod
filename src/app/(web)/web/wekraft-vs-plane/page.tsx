@@ -9,9 +9,7 @@ import { Compass, ArrowRight } from "lucide-react";
 import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "WeKraft vs Plane",
-  },
+  title: "WeKraft vs Plane (2026): VS Code Sync, Heatmaps & Autonomous AI",
   description: "Plane is an open-source clone, but it lacks developer integration. Compare Plane with WeKraft's VS Code sync, codebase heatmaps, and autonomous dev agents.",
   alternates: {
     canonical: "https://wekraft.tech/web/wekraft-vs-plane",
