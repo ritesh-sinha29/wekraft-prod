@@ -4,6 +4,7 @@
   <img src="public/logo.png" alt="Wekraft Logo" width="120" />
 </p>
 
+
 <p align="center">
   <strong>The All-in-One, AI-First Engineering & Project Management Platform</strong>
 </p>
