@@ -1,6 +1,7 @@
 "use client";
 import { useClerk, useUser } from "@clerk/nextjs";
 import { useMutation, useQuery } from "convex/react";
+import { trackConversion } from "@/lib/analytics";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   Check,
@@ -304,6 +305,7 @@ export function MultiStepOnboarding() {
 
       if (currentStep === 5) {
         await completeOnboarding();
+        trackConversion("onboarding_completed");
         toast.success("Welcome to WeKraft!");
         const postLoginRedirect = typeof window !== "undefined" ? sessionStorage.getItem("wekraft_post_login_redirect") : null;
         if (postLoginRedirect) {

@@ -1,8 +1,10 @@
 import { SignUp } from "@clerk/nextjs";
+import { TrackSignUp } from "@/components/TrackSignUp";
 
 export default function Page() {
   return (
     <div className="h-screen w-full dark bg-black relative flex items-center justify-center overflow-hidden px-4">
+      <TrackSignUp />
       <div className="z-10 relative max-w-full">
         <SignUp
           forceRedirectUrl="/auth/callback"

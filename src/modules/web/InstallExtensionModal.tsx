@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { trackConversion } from "@/lib/analytics";
 
 interface InstallExtensionModalProps {
   isOpen: boolean;
@@ -81,7 +82,10 @@ export const InstallExtensionModal: React.FC<InstallExtensionModalProps> = ({
               key={ide.name}
               href={ide.href}
               {...(ide.newTab ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              onClick={onClose}
+              onClick={() => {
+                trackConversion("extension_install_clicked", { ide: ide.name });
+                onClose();
+              }}
               className="group flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-neutral-900/40 transition-colors duration-150 cursor-pointer"
             >
               {/* logo */}
