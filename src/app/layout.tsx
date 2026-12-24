@@ -29,24 +29,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://wekraft.tech"),
   title: {
     template: "%s | WeKraft",
-    default: "WeKraft | AI-Powered Project Management & Workspace for Modern Software Teams",
+    default: "WeKraft | AI Project Management for Software Teams",
   },
   description:
-    "WeKraft is the ultimate AI-powered project management platform and collaborative workspace built for modern software teams. Plan sprints, track to-do lists, manage developer capacity, and coordinate complex projects with ease.",
-  keywords: [
-    "WeKraft",
-    "AI project management",
-    "AI project management platform",
-    "AI project manager",
-    "AI PM agent",
-    "developer workspace",
-    "sprint planning",
-    "issue tracker",
-    "agile project management",
-    "team collaboration",
-    "GitHub integration",
-    "VS Code sync",
-  ],
+    "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
   authors: [{ name: "WeKraft Team" }],
   creator: "WeKraft",
   publisher: "WeKraft",
@@ -62,8 +48,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "WeKraft | AI-Powered Project Management & Workspace for Modern Software Teams",
-    description: "The ultimate AI-powered project management platform and collaborative workspace built for modern software teams. Plan sprints, track to-dos, and manage developer capacity.",
+    title: "WeKraft | AI Project Management for Software Teams",
+    description: "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
     url: "https://wekraft.tech",
     siteName: "WeKraft",
     images: [
@@ -79,8 +65,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "WeKraft | AI-Powered Project Management & Workspace for Modern Software Teams",
-    description: "The ultimate AI-powered project management platform and collaborative workspace built for modern software teams. Plan sprints, track to-dos, and manage developer capacity.",
+    title: "WeKraft | AI Project Management for Software Teams",
+    description: "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
     images: ["/hero.png"],
   },
   icons: {
@@ -89,12 +75,6 @@ export const metadata: Metadata = {
       { url: "/logo.png", type: "image/png" },
     ],
     apple: "/logo.png",
-  },
-  other: {
-    "geo.region": "IN",
-    "geo.placename": "India",
-    "geo.position": "22.309417;72.136230",
-    ICBM: "22.309417, 72.136230",
   },
 };
 

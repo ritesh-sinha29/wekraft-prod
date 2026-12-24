@@ -323,10 +323,11 @@ const Hero = () => {
 
         <div className="flex flex-col items-center justify-center font-pop relative px-4 text-center">
           <h1 className="text-white font-sans tracking-tight text-[30px] sm:text-[44px] md:text-[62px] font-semibold leading-tight max-w-4xl">
-            <span className="hidden md:block">
+            <span className="sr-only">Your Project Lives in GitHub, so should your Workspace.</span>
+            <span aria-hidden="true" className="hidden md:block">
               Your Project Lives in Github,
             </span>
-            <span className="block md:hidden">
+            <span aria-hidden="true" className="block md:hidden">
               Your Project Lives in
               <br />
               Github, so should
@@ -431,10 +432,10 @@ const Hero = () => {
             <div className="rounded-xl overflow-hidden border border-white/10 shadow-[0_0_80px_rgba(59,130,246,0.08)]">
               <Image
                 src="/hero.png"
-                alt="Hero Image"
+                alt="WeKraft AI project management dashboard synced with GitHub"
                 className="w-full h-auto block"
-                width="1920"
-                height="1080"
+                width="1200"
+                height="675"
                 priority
                 quality={85}
                 sizes="(max-width: 768px) 100vw, 1200px"
@@ -587,10 +588,10 @@ const Hero = () => {
             <div className="rounded-xl overflow-hidden border border-white/10 shadow-[0_0_50px_rgba(59,130,246,0.1)]">
               <Image
                 src="/hero.png"
-                alt="Hero Image"
+                alt="WeKraft AI project management dashboard synced with GitHub"
                 className="w-full h-auto block"
-                width={1920}
-                height={1080}
+                width={800}
+                height={450}
                 quality={85}
                 sizes="(max-width: 768px) 100vw, 500px"
               />

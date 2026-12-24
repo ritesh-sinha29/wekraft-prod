@@ -18,11 +18,29 @@ import StructuredData from "@/components/StructuredData";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "WeKraft | AI-Powered Project Management Platform & Collaborative Workspace"
+    absolute: "WeKraft | AI Project Management for Software Teams",
   },
-  description: "WeKraft is the next-generation AI project management platform that helps software teams plan, track, and execute sprints with an AI PM agent, developer workspace, and seamless issue tracking.",
+  description:
+    "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
   alternates: {
     canonical: "https://wekraft.tech/web",
+  },
+  openGraph: {
+    title: "WeKraft | AI Project Management for Software Teams",
+    description:
+      "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
+    url: "https://wekraft.tech/web",
+    siteName: "WeKraft",
+    images: [{ url: "/hero.png", width: 1200, height: 630, alt: "WeKraft AI project management dashboard" }],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "WeKraft | AI Project Management for Software Teams",
+    description:
+      "AI-first project management for software teams, synced with GitHub. Plan sprints, track issues and ship faster with an AI PM agent.",
+    images: ["/hero.png"],
   },
 };
 
